@@ -103,3 +103,6 @@ DOMAIN-SUFFIX,civitai.red
 
 # 品技
 DOMAIN-SUFFIX,tekqart.com
+
+# NS黑商店
+DOMAIN-SUFFIX,gitlab.com
