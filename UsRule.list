@@ -2,7 +2,7 @@
 DOMAIN-SUFFIX,blue-plus.net
 
 # uu-gg
-DOMAIN-SUFFIX,uu-gg
+DOMAIN-REGEX,uu-gg
 DOMAIN-SUFFIX,imgooo.top
 DOMAIN-SUFFIX,p88.top
 
