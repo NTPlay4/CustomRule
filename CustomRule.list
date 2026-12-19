@@ -76,9 +76,6 @@ DOMAIN-SUFFIX,pytorch.org
 DOMAIN-SUFFIX,pkgs.tailscale.com
 DOMAIN-SUFFIX,dl.tailscale.com
 
-# gamer520.com
-DOMAIN-SUFFIX,gamer520.com
-
 # tailscale
 DOMAIN-SUFFIX,pkgs.tailscale.com
 DOMAIN-SUFFIX,dl.tailscale.com
