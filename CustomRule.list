@@ -96,7 +96,7 @@ DOMAIN-SUFFIX,live.cdpred.services
 DOMAIN-SUFFIX,hm3-service.hitman.io
 
 # 品技
-DOMAIN-SUFFIX,tekqart.com
+#DOMAIN-SUFFIX,tekqart.com
 
 # NS黑商店
 DOMAIN-SUFFIX,gitlab.com
